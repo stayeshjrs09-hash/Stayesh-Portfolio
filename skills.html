@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | Stayesh Shams</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding-top: 80px;
+      min-height: 100vh;
+      background: linear-gradient(to bottom, lightblue, #0d1b2a);
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: #0d1b2a;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .nav-link {
+      color: white !important;
+    }
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      margin-bottom: 30px;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .skill-item {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 15px 25px;
+      border-radius: 20px;
+      font-size: 1.2rem;
+      transition: transform 0.3s ease;
+    }
+    .skill-item:hover {
+      transform: scale(1.1);
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Stayesh Shams</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <h1>🛠️ My Skills</h1>
+
+  <div class="skills-list">
+    <div class="skill-item">💻 Coding (HTML, CSS, JavaScript)</div>
+    <div class="skill-item">🌱 Gardening</div>
+    <div class="skill-item">🎨 Drawing & Origami</div>
+    <div class="skill-item">🏆 School Position Holder</div>
+    <div class="skill-item">🤝 Helping People</div>
+    <div class="skill-item">🧠 Creative Thinking</div>
+    <div class="skill-item">📚 Fast Learner</div>
+    <div class="skill-item">🧩 Problem Solving</div>
+    <div class="skill-item">📝 Writing & Storytelling</div>
+    <div class="skill-item">🎮 Gaming (Roblox & more!)</div>
+    <div class="skill-item">🧪 Science Explorer</div>
+    <div class="skill-item">🖌️ UI Design & Styling</div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
